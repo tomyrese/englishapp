@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "626101679254",
+    "project_id": "toeic-master-b6c64",
+    "storage_bucket": "toeic-master-b6c64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626101679254:android:3fdc31dfe60f876f707eb7",
+        "android_client_info": {
+          "package_name": "com.englishapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "626101679254-88eim3u0grqf9p4a2fu9eovi7rhvjdbu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEkAfdKyB0W8lMY71c0cQYj4Y8jCRMvs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "626101679254-88eim3u0grqf9p4a2fu9eovi7rhvjdbu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
